@@ -22,7 +22,7 @@
     "@ai-sdk/provider": "^4.0.21",
     "@pickit/shared": "workspace:*",
     "ai": "^7.0.127",
-    "better-auth": "^1.7.7",
+    "better-auth": "^1.7.16",
     "bowser": "^2.14.1",
     "hono": "^4.13.12"
   },
